@@ -154,14 +154,6 @@
 }
 ```
 
-## 错误码
-
-```
-2000: 成功
-4000: 参数错误
-5000: 失败或系统错误
-```
-
 ## 例子
 
 ```javascript
@@ -189,5 +181,11 @@ async testCloudFunction () {
 
 具体使用参考 https://developers.weixin.qq.com/miniprogram/dev/wxcloud/reference-client-api/functions/callFunction.html
 
+## 错误码
 
+```
+2000: 成功
+4000: 参数错误
+5000: 失败或系统错误
+```
 

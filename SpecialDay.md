@@ -1,0 +1,2 @@
+- [接口文档](https://github.com/in-eyes/special-day/wiki/Functions)
+- [数据库设计](https://github.com/in-eyes/special-day/wiki/DB)

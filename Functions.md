@@ -1,6 +1,6 @@
 ## 云函数
 
-### \# createSpDay 创建日子
+### \# createSpDay 创建日子（ok）
 
 **request**
 

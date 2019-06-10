@@ -84,6 +84,7 @@
     active: true,
     status: 1,
     law: false,
+    dayCount: 10,
     createTime: new Date(),
     updateTime: new Date()
   }
@@ -117,6 +118,7 @@
       active: true,
       status: 1,
       law: false,
+      dayCount: 10,
       createTime: new Date(),
       updateTime: new Date()
     },
@@ -131,7 +133,8 @@
       cycleType: "year | month | none",
       active: true,
       status: 1,
-      law: false
+      law: false,
+      dayCount: 10,
       createTime: new Date(),
       updateTime: new Date()
     }

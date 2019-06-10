@@ -13,7 +13,8 @@
   dateType: "solar | lunar",
   cycleType: "year | month | none",
   active: true,
-  status: 1
+  status: 1,
+  law: false
 }
 ```
 
@@ -82,6 +83,7 @@
     cycleType: "year | month | none",
     active: true,
     status: 1,
+    law: false,
     createTime: new Date(),
     updateTime: new Date()
   }
@@ -114,6 +116,7 @@
       cycleType: "year | month | none",
       active: true,
       status: 1,
+      law: false,
       createTime: new Date(),
       updateTime: new Date()
     },
@@ -128,6 +131,7 @@
       cycleType: "year | month | none",
       active: true,
       status: 1,
+      law: false
       createTime: new Date(),
       updateTime: new Date()
     }

@@ -144,25 +144,6 @@
 }
 ```
 
-### \# deleteSpDay 删除日子
-
-**request**
-
-```javascript
-{
-  _id: "XLOIWEUROIMSVNOIWER"
-}
-```
-
-**return**
-
-```javascript
-{
-  code: 2000,
-  msg: '删除成功'
-}
-```
-
 ## 例子
 
 ```javascript

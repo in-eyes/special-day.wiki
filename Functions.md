@@ -4,6 +4,8 @@
 
 **request**
 
+**name 和 date 必填，否则返回 4000**
+
 ```javascript
 {
   name: "脱单纪念日",

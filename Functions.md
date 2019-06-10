@@ -4,7 +4,7 @@
 
 **request**
 
-**name 和 date 必填，否则返回 4000**
+*⚠️：name 和 date 必填，否则返回 4000*
 
 ```javascript
 {
@@ -33,7 +33,7 @@
 
 **request**
 
-这里需要传 _id，在获取日子的接口会返回的
+*⚠️：这里需要传 _id，在获取日子的接口会返回的*
 
 ```javascript
 {

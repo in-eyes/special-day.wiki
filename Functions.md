@@ -29,7 +29,7 @@
 }
 ```
 
-### \# updateSpDay 更新日子
+### \# updateSpDay 更新日子（ok）
 
 **request**
 
